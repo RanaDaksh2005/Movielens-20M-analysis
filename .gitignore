@@ -1,0 +1,20 @@
+# Dataset files: not redistributable and too large for GitHub
+Data/Raw/
+Data/Processed/
+*.csv
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
