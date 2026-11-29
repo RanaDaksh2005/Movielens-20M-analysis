@@ -6,6 +6,32 @@ An end-to-end exploratory analysis of the **MovieLens 20M** dataset: 20,000,263 
 
 ---
 
+## Problem statement
+
+Platforms such as Netflix, Amazon and IMDb rely on user ratings to rank items and recommend them. Raw ratings, however, are biased:
+
+- items with only a few ratings can have extreme averages;
+- a small number of very active users and popular movies dominate the data;
+- users rate on different personal scales;
+- genre and time affect scores.
+
+Rankings or recommendations built on raw ratings without checking for these effects can be misleading.
+
+**Goal:** Using 20 million MovieLens ratings, identify the main biases in user-rating data and show how movies can be ranked fairly despite them, as groundwork for a recommendation system.
+
+### Questions this project answers
+
+| Question | Where |
+|---|---|
+| Is the data reliable enough to analyse? | Notebooks 01–02 |
+| How are ratings distributed, and which movies stand out? | Notebook 03 |
+| Do genres differ in how they are rated? | Notebook 04 |
+| How do users differ in activity and rating scale? | Notebook 05 |
+| How does rating behaviour change over time? | Notebook 06 |
+| Is popularity the same as quality, and how should movies be ranked fairly? | Notebook 07 |
+
+---
+
 ## Notebooks
 
 The notebooks must be run in order, because Notebook 02 creates the processed files that Notebooks 03–07 read.
