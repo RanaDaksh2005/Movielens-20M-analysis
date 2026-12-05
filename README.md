@@ -103,4 +103,4 @@ Data from the [GroupLens Research Project](https://grouplens.org/datasets/moviel
 
 ## Author
 
-**Daksh Rana** · [GitHub](https://github.com/RanaDaksh2005)
+**Daksh Rana**, B.Tech ECE, Guru Gobind Singh Indraprastha University· [@RanaDaksh2005](https://github.com/RanaDaksh2005)
